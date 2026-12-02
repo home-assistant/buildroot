@@ -11,7 +11,7 @@ Signed-off-by: Stefan Agner <stefan@agner.ch>
  3 files changed, 70 insertions(+), 37 deletions(-)
 
 diff --git a/libcontainer/specconv/spec_linux.go b/libcontainer/specconv/spec_linux.go
-index 5713460e..37507b41 100644
+index a50fd94c..4e2be838 100644
 --- a/libcontainer/specconv/spec_linux.go
 +++ b/libcontainer/specconv/spec_linux.go
 @@ -236,6 +236,7 @@ func KnownMemoryPolicyFlags() []string {
@@ -223,7 +223,7 @@ index 5713460e..37507b41 100644
  
  func setupUserNamespace(spec *specs.Spec, config *configs.Config) error {
 diff --git a/libcontainer/specconv/spec_linux_test.go b/libcontainer/specconv/spec_linux_test.go
-index 3e532d49..1a25bc61 100644
+index 0e41caa6..ad407238 100644
 --- a/libcontainer/specconv/spec_linux_test.go
 +++ b/libcontainer/specconv/spec_linux_test.go
 @@ -895,17 +895,17 @@ func TestCreateDevices(t *testing.T) {

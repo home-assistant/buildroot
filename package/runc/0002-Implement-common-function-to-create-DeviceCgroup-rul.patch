@@ -9,7 +9,7 @@ Signed-off-by: Stefan Agner <stefan@agner.ch>
  1 file changed, 49 insertions(+), 35 deletions(-)
 
 diff --git a/libcontainer/specconv/spec_linux.go b/libcontainer/specconv/spec_linux.go
-index 37507b41..149c6546 100644
+index 4e2be838..e9e595e2 100644
 --- a/libcontainer/specconv/spec_linux.go
 +++ b/libcontainer/specconv/spec_linux.go
 @@ -787,6 +787,48 @@ func initSystemdProps(spec *specs.Spec) ([]systemdDbus.Property, error) {

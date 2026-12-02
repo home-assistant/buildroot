@@ -12,7 +12,7 @@ Signed-off-by: Stefan Agner <stefan@agner.ch>
  2 files changed, 21 insertions(+), 9 deletions(-)
 
 diff --git a/libcontainer/specconv/spec_linux.go b/libcontainer/specconv/spec_linux.go
-index 149c6546..0c93b987 100644
+index e9e595e2..15bcd6cf 100644
 --- a/libcontainer/specconv/spec_linux.go
 +++ b/libcontainer/specconv/spec_linux.go
 @@ -436,7 +436,7 @@ func CreateLibcontainerConfig(opts *CreateOpts) (*configs.Config, error) {

@@ -12,7 +12,7 @@ Signed-off-by: Stefan Agner <stefan@agner.ch>
  2 files changed, 21 insertions(+), 9 deletions(-)
 
 diff --git a/libcontainer/specconv/spec_linux.go b/libcontainer/specconv/spec_linux.go
-index 5aafa2ef..999f8b48 100644
+index 149c6546..0c93b987 100644
 --- a/libcontainer/specconv/spec_linux.go
 +++ b/libcontainer/specconv/spec_linux.go
 @@ -436,7 +436,7 @@ func CreateLibcontainerConfig(opts *CreateOpts) (*configs.Config, error) {
@@ -34,7 +34,7 @@ index 5aafa2ef..999f8b48 100644
  next:
  	for _, ad := range AllowedDevices {
 diff --git a/update.go b/update.go
-index 11a15718..5e9f89b5 100644
+index c4dd4d7b..1e64760c 100644
 --- a/update.go
 +++ b/update.go
 @@ -13,6 +13,7 @@ import (
@@ -45,7 +45,7 @@ index 11a15718..5e9f89b5 100644
  	"github.com/opencontainers/runtime-spec/specs-go"
  	"github.com/urfave/cli"
  )
-@@ -358,6 +359,24 @@ other options are ignored.
+@@ -359,6 +360,24 @@ other options are ignored.
  		config.Cgroups.Resources.PidsLimit = r.Pids.Limit
  		config.Cgroups.Resources.Unified = r.Unified
  
@@ -70,7 +70,7 @@ index 11a15718..5e9f89b5 100644
  		// Update Intel RDT
  		l3CacheSchema := context.String("l3-cache-schema")
  		memBwSchema := context.String("mem-bw-schema")
-@@ -385,13 +404,6 @@ other options are ignored.
+@@ -386,13 +405,6 @@ other options are ignored.
  			}
  		}
  

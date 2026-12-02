@@ -9,10 +9,10 @@ Signed-off-by: Stefan Agner <stefan@agner.ch>
  1 file changed, 62 insertions(+)
 
 diff --git a/tests/integration/update.bats b/tests/integration/update.bats
-index 68e0fdd3..4478a7dd 100644
+index 07f3eff1..7a7ab977 100644
 --- a/tests/integration/update.bats
 +++ b/tests/integration/update.bats
-@@ -854,6 +854,68 @@ EOF
+@@ -853,6 +853,68 @@ EOF
  	[ -z "$(<"$CONTAINER_OUTPUT")" ]
  }
  

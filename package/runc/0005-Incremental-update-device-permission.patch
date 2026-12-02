@@ -8,10 +8,10 @@ Subject: [PATCH] Incremental update device permission
  1 file changed, 1 insertion(+), 4 deletions(-)
 
 diff --git a/update.go b/update.go
-index 5e9f89b5..8f84094f 100644
+index 1e64760c..5e5703f1 100644
 --- a/update.go
 +++ b/update.go
-@@ -360,10 +360,7 @@ other options are ignored.
+@@ -361,10 +361,7 @@ other options are ignored.
  		config.Cgroups.Resources.Unified = r.Unified
  
  		if len(r.Devices) > 0 {

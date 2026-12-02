@@ -10,7 +10,7 @@ as default to get the special treatment the other default devices have.
  1 file changed, 1 insertion(+)
 
 diff --git a/libcontainer/specconv/spec_linux.go b/libcontainer/specconv/spec_linux.go
-index 999f8b48..c4e22457 100644
+index 0c93b987..4e91877b 100644
 --- a/libcontainer/specconv/spec_linux.go
 +++ b/libcontainer/specconv/spec_linux.go
 @@ -369,6 +369,7 @@ var AllowedDevices = []*devices.Device{

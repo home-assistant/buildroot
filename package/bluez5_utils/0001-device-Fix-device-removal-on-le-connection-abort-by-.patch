@@ -44,7 +44,7 @@ diff --git a/src/device.c b/src/device.c
 index 902c4aa..cb901c0 100644
 --- a/src/device.c
 +++ b/src/device.c
-@@ -6233,8 +6233,12 @@ static void att_connect_cb(GIOChannel *io, GError *gerr, gpointer user_data)
+@@ -6781,8 +6781,12 @@ static void att_connect_cb(GIOChannel *io, GError *gerr, gpointer user_data)
  	if (gerr) {
  		DBG("%s", gerr->message);
  

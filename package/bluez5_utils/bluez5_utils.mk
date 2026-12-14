@@ -135,15 +135,6 @@ BLUEZ5_UTILS_CONF_OPTS += --disable-sixaxis
 endif
 
 ifeq ($(BR2_PACKAGE_BLUEZ5_UTILS_DEPRECATED),y)
-# install gatttool (For some reason upstream choose not to do it by default)
-# gattool depends on the client for readline
-ifeq ($(BR2_PACKAGE_BLUEZ5_UTILS_CLIENT),y)
-define BLUEZ5_UTILS_INSTALL_GATTTOOL
-	$(INSTALL) -D -m 0755 $(@D)/attrib/gatttool $(TARGET_DIR)/usr/bin/gatttool
-endef
-BLUEZ5_UTILS_POST_INSTALL_TARGET_HOOKS += BLUEZ5_UTILS_INSTALL_GATTTOOL
-endif
-
 # hciattach_bcm43xx defines default firmware path in `/etc/firmware`, but
 # Broadcom firmware blobs are usually located in `/lib/firmware`.
 BLUEZ5_UTILS_CONF_ENV += \

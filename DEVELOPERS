@@ -214,6 +214,7 @@ F:	package/jq/
 F:	package/libapparmor/
 F:	package/libb64/
 F:	package/libdill/
+F:	package/libkcapi/
 F:	package/mender/
 F:	package/mender-artifact/
 F:	package/mono/
@@ -1301,6 +1302,7 @@ F:	package/vim/
 F:	package/wilc-driver/
 F:	package/wireshark/
 F:	package/zlib-ng/
+F:	support/testing/tests/package/test_swugenerator.py
 F:	toolchain/
 
 N:	Graeme Smecher <gsmecher@threespeedlogic.com>
@@ -2429,7 +2431,7 @@ F:	toolchain/toolchain-bare-metal-buildroot/
 N:	Nicola Di Lieto <nicola.dilieto@gmail.com>
 F:	package/uacme/
 
-N:	Nicolas Carrier <nicolas.carrier@orolia.com>
+N:	Nicolas Carrier <carrier.nicolas0@gmail.com>
 F:	package/bmap-tools/
 F:	package/composer/
 F:	package/libdbi/
@@ -2958,6 +2960,7 @@ N:	Shubham Chakraborty <chakrabortyshubham66@gmail.com>
 F:	package/ccache/
 F:	package/dos2unix/
 F:	package/htop/
+F:	package/lsof/
 F:	package/pv/
 F:	package/unrar/
 F:	package/xterm/
@@ -3077,9 +3080,6 @@ F:	package/tl-expected/
 N:	Takumi Takahashi <takumiiinn@gmail.com>
 F:	package/gsettings-desktop-schemas/
 F:	package/libcanberra/
-
-N:	Tan En De <ende.tan@starfivetech.com>
-F:	package/libkcapi/
 
 N:	Theo Debrouwere <t.debrouwere@televic.com>
 F:	package/pugixml/
